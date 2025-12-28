@@ -1,0 +1,65 @@
+/* Write your CSS here
+.card {
+  width: 20%;
+  border:2px solid #b5b7c4;
+  border-radius: 25px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.inner- */
+
+.appointment-item {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border: 1px solid #b5b7c4;
+  border-radius: 12px;
+  background-color: #ffffff;
+  /* Adjust width as needed, or let flexbox handle it in the parent */
+  min-width: 300px;
+  list-style-type: none;
+}
+
+.header-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.title {
+  color: #171f46;
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.star-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  padding: 0;
+}
+
+.star-img {
+  width: 25px;
+  height: 25px;
+}
+
+.date {
+  color: #b5b7c4;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  margin: 0;
+}
+
+li {
+  margin: 20px;
+}

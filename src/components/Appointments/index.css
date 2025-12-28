@@ -1,0 +1,139 @@
+.back {
+  background-image: linear-gradient(to bottom, #fbc7d4, #9796f0);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+input[type='date'] {
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  background-color: #fff;
+  color: #111827;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+input[type='text'] {
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  background-color: #fff;
+  color: #111827;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.add-button {
+  background-color: #8b5cf6;
+  color: white;
+  height: 35px;
+  width: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  margin-top: 15px;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.divider {
+  border: none;
+  height: 2px;
+  background-color: #e5e7eb;
+  margin: 32px 0;
+}
+
+.main {
+  padding: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+  width: 85%;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+}
+
+.inner-main {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.input-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 40%;
+}
+
+.appointment-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.img11 {
+  width: 35%;
+}
+
+.header-with-filter-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.appointments-heading {
+  color: #171f46;
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.filter-style {
+  color: #b5b7c4;
+  background-color: transparent;
+  border: 1px solid #b5b7c4;
+  margin-left: 10px;
+  border-radius: 16px;
+  padding: 6px 16px;
+  font-family: 'Roboto';
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+}
+
+.filter-filled {
+  background-color: #8b5cf6;
+  color: #ffffff;
+  border: 1px solid #8b5cf6;
+}
